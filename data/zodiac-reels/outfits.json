@@ -2,7 +2,7 @@
   {
     "date": "2026-11-25",
     "sign": "天蠍座",
-    "status": "PROTOTYPE",
+    "status": "FINAL_LOCKED",
     "top_id": "ivory-satin-vneck-drape-blouse",
     "top_category": "緞面上衣",
     "top_silhouette": "V領垂墜",
@@ -13,13 +13,13 @@
     "bottom_fabric": "西裝布",
     "outerwear": "深橄欖綠挺版西裝外套",
     "accessory": "銀色小圈耳環＋細鍊",
-    "product_sku": "",
-    "notes": "11/25 天蠍座 Reels v3 測試造型，並非已公開販售的商品 SKU"
+    "product_sku": "C1065;B1336",
+    "notes": "11/25 天蠍座 Reels v8 歷史定稿已鎖定；第五幕實際使用安蘋 C1065 自然圓弧耳圈與 B1336 幾何銀項鍊（確認 S925）。影片不可覆蓋；商品當前庫存／圖片授權仍需獨立確認。"
   },
   {
     "date": "2026-11-30",
     "sign": "射手座",
-    "status": "DRAFT_RENDERED",
+    "status": "DRAFT_NEEDS_JEWELRY_REPLACEMENT",
     "top_id": "cream-ribbed-turtleneck-navy-cropped-jacket",
     "top_category": "高領羅紋針織",
     "top_silhouette": "貼身高領",
@@ -29,8 +29,9 @@
     "bottom_silhouette": "拼接A字",
     "bottom_fabric": "仿麂皮",
     "outerwear": "深海軍藍短版挺身外套",
-    "accessory": "安蘋 C1065 S925 自然圓弧耳圈、B1336 S925 幾何項鍊（作為銀飾對比搭配靈感）",
-    "product_sku": "C1065;B1336",
-    "notes": "11/30 台灣太陽射手、月亮獅子轉處女。18秒初版已產出並存 Canva VAHcW3-GREg；產品圖片沿用既有核對款式，正式公開前仍需確認當前授權及供貨。"
+    "accessory": "待重選：兩款不同於 11/25 天蠍座 C1065／B1336 的真實安蘋飾品，需呼應第4幕金色首飾與整體穿搭；不得使用 AI 假造商品照",
+    "product_sku": "",
+    "notes": "11/30 射手座 18 秒初版已渲染並存 Canva VAHcW3-GREg，但第5幕飾品重複前作，故非可發布定稿。第五幕改用 B 品牌定位型文案；正式選品後回填 product_sku 並重製第五幕及 MP4。",
+    "draft_rendered_product_sku": "C1065;B1336"
   }
 ]
