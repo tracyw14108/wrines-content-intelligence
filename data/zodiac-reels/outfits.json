@@ -29,11 +29,38 @@
     "bottom_silhouette": "拼接A字",
     "bottom_fabric": "仿麂皮",
     "outerwear": "深海軍藍短版挺身外套",
-    "accessory": "安蘋 C860 極簡弧形耳釘（金色版，S925）＋ B772 馬眼鋯石項鍊（金色版，S925），第5幕使用安蘋官方實拍",
-    "product_sku": "C860;B772",
-    "notes": "11/30 射手座 18秒六幕正式定稿：11/30 天蠍款重複錯誤已修正。第五幕兩件不同飾品：C860 金色弧形耳釘、B772 金色馬眼鋯石項鍊，兩者官網標示 S925/925銀；模特兒金色飾品方向一致。品牌定位B署名已套用，正式MP4於本次對話檔案與Canva。11/25 天蠍 v8 保留不覆蓋；商品圖片使用權及當前供貨獨立確認。",
+    "accessory": "安蘋官方圖片包原圖：C773 金色蛇形垂墜耳環 S925、B549 金色波紋月亮項鍊 S925（第5幕無浮水印）",
+    "product_sku": "C773;B549",
+    "notes": "11/30 射手座 v2 鎖定：第五幕重新使用使用者安蘋 Apphoto 官方圖片包 2025/2026 原圖 (非官網浮水印照)，逐檔按封存 MANIFEST SHA256 核對並目視確認無浮水印。SKU C773/B549；18秒540格30fps 1080x1920；第五幕 B 版品牌署名。Canva 資產 VAHcYgcrzxk。歷史 C860/B772 浮水印版不供公開使用。商品圖授權與現貨仍需供應商確認。",
     "draft_rendered_product_sku": "C1065;B1336",
     "canva_asset_name": "W.RINES｜2026.11.30 射手座｜18秒Reels 正式定稿",
-    "scene_05_branding": "W.RINES 唯映風尚｜每日星象 × 風格穿搭靈感｜@w.rines_"
+    "scene_05_branding": "W.RINES 唯映風尚｜每日星象 × 風格穿搭靈感｜@w.rines_",
+    "jewelry_source_proof": [
+      {
+        "sku": "C773",
+        "source": "ANPIN_APPHOTO_OFFICIAL",
+        "product_id": "c773-1",
+        "archive": "anpin-apphoto-2025-part-004.zip",
+        "archive_path": "official-images/2025/F廠/耳環/c773-1/02.jpg",
+        "sha256": "1feeb3208d6301c23c210ce02fd26ff8b19c37c27b3bd794426238576672f260",
+        "watermark_visual_review": "PASS"
+      },
+      {
+        "sku": "B549",
+        "source": "ANPIN_APPHOTO_OFFICIAL",
+        "product_id": "b549",
+        "archive": "anpin-apphoto-2026-part-005.zip",
+        "archive_path": "official-images/2026/F廠/項鍊/b549/03.jpg",
+        "sha256": "22b215a1e47cc8dcb4adbfc1d6b308e0da5e1ed0ac8fce8942f817107d1f46f6",
+        "watermark_visual_review": "PASS"
+      }
+    ],
+    "source_archive_tag": "anpin-apphoto-private-archive-45708132618-1",
+    "canva_final_video_asset_id": "VAHcYgcrzxk",
+    "canva_final_scene05_image_asset_id": "MAHcYi38lSw",
+    "superseded_video_asset_ids": [
+      "VAHcW3-GREg",
+      "VAHcYcBh6Qc"
+    ]
   }
 ]
