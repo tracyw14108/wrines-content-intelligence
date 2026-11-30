@@ -19,7 +19,7 @@
   {
     "date": "2026-11-30",
     "sign": "射手座",
-    "status": "DRAFT_NEEDS_JEWELRY_REPLACEMENT",
+    "status": "FINAL_LOCKED",
     "top_id": "cream-ribbed-turtleneck-navy-cropped-jacket",
     "top_category": "高領羅紋針織",
     "top_silhouette": "貼身高領",
@@ -29,9 +29,11 @@
     "bottom_silhouette": "拼接A字",
     "bottom_fabric": "仿麂皮",
     "outerwear": "深海軍藍短版挺身外套",
-    "accessory": "待重選：兩款不同於 11/25 天蠍座 C1065／B1336 的真實安蘋飾品，需呼應第4幕金色首飾與整體穿搭；不得使用 AI 假造商品照",
-    "product_sku": "",
-    "notes": "11/30 射手座 18 秒初版已渲染並存 Canva VAHcW3-GREg，但第5幕飾品重複前作，故非可發布定稿。第五幕改用 B 品牌定位型文案；正式選品後回填 product_sku 並重製第五幕及 MP4。",
-    "draft_rendered_product_sku": "C1065;B1336"
+    "accessory": "安蘋 C860 極簡弧形耳釘（金色版，S925）＋ B772 馬眼鋯石項鍊（金色版，S925），第5幕使用安蘋官方實拍",
+    "product_sku": "C860;B772",
+    "notes": "11/30 射手座 18秒六幕正式定稿：11/30 天蠍款重複錯誤已修正。第五幕兩件不同飾品：C860 金色弧形耳釘、B772 金色馬眼鋯石項鍊，兩者官網標示 S925/925銀；模特兒金色飾品方向一致。品牌定位B署名已套用，正式MP4於本次對話檔案與Canva。11/25 天蠍 v8 保留不覆蓋；商品圖片使用權及當前供貨獨立確認。",
+    "draft_rendered_product_sku": "C1065;B1336",
+    "canva_asset_name": "W.RINES｜2026.11.30 射手座｜18秒Reels 正式定稿",
+    "scene_05_branding": "W.RINES 唯映風尚｜每日星象 × 風格穿搭靈感｜@w.rines_"
   }
 ]
