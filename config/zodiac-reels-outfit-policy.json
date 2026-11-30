@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "timezone": "Asia/Taipei",
   "format": "IG Reels only",
   "premise": "Each date and sun sign receives a distinct outfit; changing color alone never qualifies as a new top or bottom.",
@@ -28,9 +28,26 @@
       "hide_other_materials": true,
       "do_not_infer_from_photo": true,
       "display_with_original_supplier_short_name": true
-    }
+    },
+    "jewelry_sku_cooldown_days": 30,
+    "jewelry_all_selected_skus_must_change_each_day": true,
+    "jewelry_same_pair_never_repeat": true,
+    "jewelry_styles_must_match_full_outfit_model": true,
+    "jewelry_skus_required_before_final_approval": true,
+    "jewelry_sku_field_format": "product_sku: semicolon-separated supplier SKUs used in the fifth scene; non-publishable draft may have no final SKU",
+    "non_publishable_draft_statuses": [
+      "DRAFT_NEEDS_JEWELRY_REPLACEMENT"
+    ]
   },
   "records_location": "data/zodiac-reels/outfits.json",
   "validation_command": "python scripts/check_zodiac_reels_outfits.py",
-  "final_note": "A validator can reject duplicate planned looks, but source research and actual Reels creation must write their selected outfits to the shared record before production."
+  "final_note": "A validator can reject duplicate planned looks, but source research and actual Reels creation must write their selected outfits to the shared record before production.",
+  "daily_sign_selection": "One Reels per Taiwan calendar date: actual tropical Sun sign. Verify exact ingress time on zodiac cusp dates.",
+  "scene_05_branding": {
+    "selected_version": "B｜品牌定位型",
+    "line_1": "W.RINES 唯映風尚",
+    "line_2": "每日星象 × 風格穿搭靈感｜@w.rines_",
+    "replace_old_supplier_audit_note": true,
+    "supplier_photo_credit": "Keep required supplier image-use and attribution notices in the caption or designated credits per supplier terms; do not imply W.RINES owns supplier photos"
+  }
 }
