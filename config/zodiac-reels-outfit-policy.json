@@ -37,7 +37,8 @@
     "jewelry_sku_field_format": "product_sku: semicolon-separated supplier SKUs used in the fifth scene; non-publishable draft may have no final SKU",
     "non_publishable_draft_statuses": [
       "DRAFT_NEEDS_JEWELRY_REPLACEMENT"
-    ]
+    ],
+    "jewelry_min_skus_for_final": 2
   },
   "records_location": "data/zodiac-reels/outfits.json",
   "validation_command": "python scripts/check_zodiac_reels_outfits.py",
