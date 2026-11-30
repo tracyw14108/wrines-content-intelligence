@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "timezone": "Asia/Taipei",
   "format": "IG Reels only",
   "premise": "Each date and sun sign receives a distinct outfit; changing color alone never qualifies as a new top or bottom.",
@@ -38,7 +38,12 @@
     "non_publishable_draft_statuses": [
       "DRAFT_NEEDS_JEWELRY_REPLACEMENT"
     ],
-    "jewelry_min_skus_for_final": 2
+    "jewelry_min_skus_for_final": 2,
+    "jewelry_source_photo_must_come_from_user_supplied_original_image_pack": true,
+    "jewelry_public_shop_display_photo_forbidden_without_separate_authorization": true,
+    "jewelry_visible_supplier_watermark_must_be_rejected_before_final": true,
+    "jewelry_image_original_sha256_proof_required": true,
+    "jewelry_product_photo_should_not_be_ai_generated": true
   },
   "records_location": "data/zodiac-reels/outfits.json",
   "validation_command": "python scripts/check_zodiac_reels_outfits.py",
@@ -50,5 +55,6 @@
     "line_2": "每日星象 × 風格穿搭靈感｜@w.rines_",
     "replace_old_supplier_audit_note": true,
     "supplier_photo_credit": "Keep required supplier image-use and attribution notices in the caption or designated credits per supplier terms; do not imply W.RINES owns supplier photos"
-  }
+  },
+  "image_QA_note": "Before publishing, visually inspect the actual exported video fifth-scene frame: no visible supplier watermark, genuine product archive photo and SHA256 matching original manifest; this source-and-watermark audit is separate from the garment/SKU CI validator."
 }
